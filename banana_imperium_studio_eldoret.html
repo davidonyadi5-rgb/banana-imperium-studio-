@@ -1,0 +1,941 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Banana Imperium Studio | Luxury Photography — Seven Sunday Building, Eldoret</title>
+  
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Google Fonts: Cinzel / Playfair Display for Editorial Luxury & Plus Jakarta Sans / Inter for Clean UI -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            serif: ['Playfair Display', 'serif'],
+          },
+          colors: {
+            obsidian: '#0B0D10',
+            charcoal: '#14171D',
+            slateDark: '#1C2029',
+            gold: {
+              DEFAULT: '#D4AF37',
+              light: '#F3D266',
+              amber: '#F59E0B',
+              dark: '#997A15'
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      background-color: #0B0D10;
+      color: #F8F9FA;
+    }
+    .gold-gradient-text {
+      background: linear-gradient(135deg, #F3D266 0%, #D4AF37 50%, #F59E0B 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .gold-border-glow {
+      box-shadow: 0 0 25px rgba(212, 175, 55, 0.12);
+    }
+    .viewfinder-corner {
+      position: absolute;
+      width: 18px;
+      height: 18px;
+      border-color: #D4AF37;
+      opacity: 0.75;
+      transition: all 0.3s ease;
+    }
+    .photo-card:hover .viewfinder-corner {
+      width: 24px;
+      height: 24px;
+      opacity: 1;
+    }
+    /* Custom scrollbar for JJDOJEROME chat */
+    .chat-scroll::-webkit-scrollbar {
+      width: 5px;
+    }
+    .chat-scroll::-webkit-scrollbar-track {
+      background: #14171D;
+    }
+    .chat-scroll::-webkit-scrollbar-thumb {
+      background: #D4AF37;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-gold selection:text-obsidian overflow-x-hidden">
+
+  <!-- ===================================================================== -->
+  <!-- EDIT HERE 1: STUDIO TOP NAVIGATION & CONTACT PHONE / WHATSAPP         -->
+  <!-- ===================================================================== -->
+  <header class="sticky top-0 z-40 bg-obsidian/90 backdrop-blur-md border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <!-- Brand Logo -->
+      <a href="#home" class="flex items-center gap-3 group">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-gold-light via-gold to-gold-amber flex items-center justify-center text-obsidian font-serif font-bold text-xl shadow-lg">
+          BI
+        </div>
+        <div>
+          <span class="font-serif text-lg sm:text-xl font-bold tracking-wide text-white block leading-none">
+            BANANA IMPERIUM
+          </span>
+          <span class="text-[11px] uppercase tracking-[0.22em] text-gold font-medium">
+            Studio • Eldoret City
+          </span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-gray-300">
+        <a href="#portfolio" class="hover:text-gold transition">Sample Gallery</a>
+        <a href="#packages" class="hover:text-gold transition">Packages (KES)</a>
+        <a href="#location" class="hover:text-gold transition">Seven Sunday Bldg</a>
+        <a href="#booking" class="hover:text-gold transition">Book Session</a>
+      </nav>
+
+      <!-- Action Buttons -->
+      <div class="flex items-center gap-3">
+        <button onclick="toggleChat(true)" class="hidden sm:inline-flex items-center gap-2 px-4 py-2 rounded-full border border-gold/40 bg-charcoal hover:bg-gold/10 text-gold text-xs font-semibold transition">
+          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          Chat with JJDOJEROME
+        </button>
+        <a href="#booking" class="px-5 py-2.5 rounded-full bg-gradient-to-r from-gold to-gold-amber text-obsidian font-semibold text-xs sm:text-sm hover:brightness-110 transition shadow-md">
+          Book Shoot
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================================================================== -->
+  <!-- HERO SECTION: ELDORET CITY (CITY OF CHAMPIONS) & STUDIO SHOWCASE      -->
+  <!-- ===================================================================== -->
+  <section id="home" class="relative pt-12 pb-20 lg:pt-20 lg:pb-28 overflow-hidden">
+    <!-- Ambient Golden-Hour Background Glow -->
+    <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[90vw] max-w-4xl h-80 bg-gold/10 blur-[130px] rounded-full pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="grid lg:grid-cols-12 gap-12 items-center">
+        <!-- Left Content -->
+        <div class="lg:col-span-7 text-center lg:text-left">
+          <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-charcoal border border-gold/30 text-gold text-xs font-medium mb-6">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+            Seven Sunday Building • Kimalel Street, Eldoret City
+          </div>
+
+          <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight text-white mb-6">
+            Capturing Iconic Moments in the <span class="gold-gradient-text">City of Champions</span>
+          </h1>
+
+          <p class="text-gray-300 text-base sm:text-lg max-w-2xl mx-auto lg:mx-0 mb-8 leading-relaxed">
+            Welcome to <strong class="text-white">Banana Imperium Studio</strong>. From luxury editorial studio portraits at <strong class="text-gold">Seven Sunday Building</strong> to golden-hour outdoor shoots across Eldoret, we craft timeless visuals with precision lighting and artistry.
+          </p>
+
+          <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+            <a href="#booking" class="w-full sm:w-auto px-8 py-4 rounded-xl bg-gradient-to-r from-gold to-gold-amber text-obsidian font-bold text-sm tracking-wide hover:brightness-110 transition text-center shadow-lg">
+              Reserve Your Studio Date
+            </a>
+            <button onclick="toggleChat(true)" class="w-full sm:w-auto px-7 py-4 rounded-xl bg-charcoal hover:bg-slateDark border border-white/15 text-white font-semibold text-sm flex items-center justify-center gap-2.5 transition">
+              <svg class="w-5 h-5 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z"/></svg>
+              Chat with JJDOJEROME
+            </button>
+          </div>
+
+          <!-- Quick Highlights -->
+          <div class="grid grid-cols-3 gap-4 mt-12 pt-8 border-t border-white/10 max-w-lg mx-auto lg:mx-0">
+            <div>
+              <p class="font-serif text-2xl font-bold text-gold">4K / RAW</p>
+              <p class="text-xs text-gray-400 mt-1">Pro Full-Frame Gear</p>
+            </div>
+            <div>
+              <p class="font-serif text-2xl font-bold text-gold">48 Hrs</p>
+              <p class="text-xs text-gray-400 mt-1">Express Retouching</p>
+            </div>
+            <div>
+              <p class="font-serif text-2xl font-bold text-gold">Eldoret</p>
+              <p class="text-xs text-gray-400 mt-1">Seven Sunday Bldg</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Visual: Custom Architectural SVG of Eldoret City & Seven Sunday Building -->
+        <div class="lg:col-span-5">
+          <div class="relative rounded-3xl bg-charcoal border border-gold/30 p-5 sm:p-6 gold-border-glow">
+            <div class="flex items-center justify-between mb-4">
+              <span class="text-xs font-semibold uppercase tracking-widest text-gold">Studio Landmark View</span>
+              <span class="text-xs px-2.5 py-1 rounded-full bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">Open Today • Eldoret</span>
+            </div>
+
+            <!-- Custom Illustrated Eldoret Horizon & Seven Sunday Building Architectural SVG -->
+            <div class="rounded-2xl overflow-hidden bg-obsidian border border-white/10">
+              <svg viewBox="0 0 500 340" class="w-full h-auto block" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#0B0D10"/>
+                    <stop offset="65%" stop-color="#1E1B18"/>
+                    <stop offset="100%" stop-color="#4A3714"/>
+                  </linearGradient>
+                  <linearGradient id="sunGlow" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#F3D266"/>
+                    <stop offset="100%" stop-color="#D4AF37" stop-opacity="0.1"/>
+                  </linearGradient>
+                </defs>
+                <!-- Rift Valley Golden Hour Sky -->
+                <rect width="500" height="340" fill="url(#skyGrad)"/>
+                <!-- Rising Rift Valley Sun -->
+                <circle cx="370" cy="145" r="56" fill="url(#sunGlow)"/>
+                <!-- Distant Nandi / Rift Escarpment Hills -->
+                <path d="M0 225 Q95 170 210 210 T420 190 L500 205 L500 340 L0 340 Z" fill="#14171D"/>
+                <path d="M0 245 Q140 205 270 235 T500 220 L500 340 L0 340 Z" fill="#181C24"/>
+                
+                <!-- Eldoret Skyline Silhouettes -->
+                <rect x="30" y="185" width="42" height="95" rx="3" fill="#1F2430"/>
+                <rect x="82" y="160" width="52" height="120" rx="3" fill="#252B38"/>
+                <rect x="365" y="175" width="48" height="105" rx="3" fill="#1F2430"/>
+                <rect x="422" y="195" width="45" height="85" rx="3" fill="#252B38"/>
+
+                <!-- SEVEN SUNDAY BUILDING (Centerpiece Hero Architecture) -->
+                <rect x="165" y="105" width="170" height="175" rx="6" fill="#14171D" stroke="#D4AF37" stroke-width="2"/>
+                <!-- Rooftop Crown & Studio Beacon -->
+                <rect x="185" y="88" width="130" height="17" rx="3" fill="#D4AF37"/>
+                <text x="250" y="100" text-anchor="middle" fill="#0B0D10" font-family="Inter, sans-serif" font-weight="800" font-size="9" letter-spacing="1.5">SEVEN SUNDAY BLDG</text>
+                
+                <!-- Illuminated Studio Windows -->
+                <g fill="#D4AF37" fill-opacity="0.25" stroke="#D4AF37" stroke-opacity="0.5" stroke-width="1">
+                  <rect x="182" y="120" width="38" height="22" rx="2"/>
+                  <rect x="231" y="120" width="38" height="22" rx="2" fill-opacity="0.65"/>
+                  <rect x="280" y="120" width="38" height="22" rx="2"/>
+
+                  <rect x="182" y="154" width="38" height="22" rx="2" fill-opacity="0.55"/>
+                  <rect x="231" y="154" width="38" height="22" rx="2"/>
+                  <rect x="280" y="154" width="38" height="22" rx="2" fill-opacity="0.65"/>
+
+                  <rect x="182" y="188" width="38" height="22" rx="2"/>
+                  <rect x="231" y="188" width="38" height="22" rx="2" fill-opacity="0.7"/>
+                  <rect x="280" y="188" width="38" height="22" rx="2"/>
+                </g>
+
+                <!-- Banana Imperium Studio Entrance -->
+                <rect x="210" y="226" width="80" height="54" rx="4" fill="#0B0D10" stroke="#F59E0B" stroke-width="1.5"/>
+                <text x="250" y="246" text-anchor="middle" fill="#F3D266" font-family="Inter, sans-serif" font-weight="700" font-size="8">BANANA IMPERIUM</text>
+                <text x="250" y="258" text-anchor="middle" fill="#9CA3AF" font-family="Inter, sans-serif" font-size="7">STUDIO SUITE</text>
+
+                <!-- Kimalel Street Foreground -->
+                <rect x="0" y="280" width="500" height="60" fill="#0B0D10"/>
+                <line x1="0" y1="280" x2="500" y2="280" stroke="#D4AF37" stroke-opacity="0.4" stroke-width="1.5"/>
+                <line x1="20" y1="308" x2="90" y2="308" stroke="#D4AF37" stroke-opacity="0.35" stroke-width="2" stroke-dasharray="14 14"/>
+                <line x1="150" y1="308" x2="350" y2="308" stroke="#D4AF37" stroke-opacity="0.35" stroke-width="2" stroke-dasharray="14 14"/>
+                <line x1="400" y1="308" x2="480" y2="308" stroke="#D4AF37" stroke-opacity="0.35" stroke-width="2" stroke-dasharray="14 14"/>
+                <text x="250" y="328" text-anchor="middle" fill="#D4AF37" font-family="Inter, sans-serif" font-weight="600" font-size="10" letter-spacing="2">KIMALEL STREET • ELDORET CITY, KENYA</text>
+              </svg>
+            </div>
+
+            <div class="mt-4 flex items-center justify-between text-xs text-gray-400">
+              <span>0.5143° N, 35.2698° E • Uasin Gishu</span>
+              <a href="#location" class="text-gold hover:underline font-medium">View Directions &rarr;</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- EDIT HERE 2: PORTFOLIO SAMPLE PHOTO SLOTS (ADD YOUR OWN PHOTOS HERE!)  -->
+  <!-- ===================================================================== -->
+  <!--
+    HOW TO ADD YOUR OWN PHOTOS LATER IN VS CODE / GITHUB:
+    1. Create a folder named "images" in the same folder as this index.html file.
+    2. Put your photos inside it named: photo1.jpg, photo2.jpg, photo3.jpg, photo4.jpg, photo5.jpg, photo6.jpg
+    3. In each slot below, uncomment the <img src="images/photoX.jpg" ...> line and remove/hide the placeholder box!
+  -->
+  <section id="portfolio" class="py-20 bg-charcoal/60 border-y border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-[0.25em] text-gold">Curated Studio Showcase</span>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white mt-2">Sample Photoshoot Slots</h2>
+          <p class="text-gray-400 text-sm sm:text-base mt-2 max-w-2xl">
+            Ready-to-customize gallery frames. You can click <strong class="text-gold">"Test Photo"</strong> on any frame right now to preview how your images look before uploading them to GitHub.
+          </p>
+        </div>
+        <div class="text-xs text-gray-400 bg-obsidian px-4 py-2.5 rounded-xl border border-white/10">
+          Folder Path Ready: <code class="text-gold">images/photo1.jpg</code> &rarr; <code class="text-gold">photo6.jpg</code>
+        </div>
+      </div>
+
+      <!-- 6-Slot Responsive Grid -->
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-7">
+
+        <!-- ==================== SAMPLE PHOTO SLOT 1 ==================== -->
+        <div class="photo-card group relative rounded-2xl bg-obsidian border border-white/10 overflow-hidden flex flex-col">
+          <div class="relative aspect-[4/5] bg-gradient-to-b from-slateDark to-obsidian flex flex-col items-center justify-center p-6 text-center overflow-hidden">
+            <!-- Viewfinder Corners -->
+            <span class="viewfinder-corner top-4 left-4 border-t-2 border-l-2"></span>
+            <span class="viewfinder-corner top-4 right-4 border-t-2 border-r-2"></span>
+            <span class="viewfinder-corner bottom-4 left-4 border-b-2 border-l-2"></span>
+            <span class="viewfinder-corner bottom-4 right-4 border-b-2 border-r-2"></span>
+
+            <!-- UNCOMMENT THIS IMG TAG WHEN YOU ADD YOUR PHOTO IN GITHUB / VS CODE: -->
+            <!-- <img src="images/photo1.jpg" alt="Editorial Studio Portrait" class="absolute inset-0 w-full h-full object-cover" /> -->
+
+            <!-- Live Preview Image Element (Used when testing local photos in browser) -->
+            <img id="preview-img-1" alt="Sample 1 Preview" class="hidden absolute inset-0 w-full h-full object-cover z-10" />
+
+            <!-- Empty Frame Placeholder UI -->
+            <div id="placeholder-1" class="relative z-0 flex flex-col items-center">
+              <div class="w-14 h-14 rounded-2xl bg-gold/10 border border-gold/30 flex items-center justify-center text-gold mb-4">
+                <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M15 13a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+              </div>
+              <span class="text-xs font-mono text-gold bg-gold/10 px-3 py-1 rounded-full mb-2">images/photo1.jpg</span>
+              <p class="text-sm font-medium text-gray-300">Sample Slot #01</p>
+              <p class="text-xs text-gray-500 mt-1 max-w-[200px]">Drop your best studio portrait here in VS Code / GitHub</p>
+            </div>
+          </div>
+
+          <div class="p-5 border-t border-white/10 flex items-center justify-between bg-charcoal">
+            <div>
+              <h3 class="font-serif font-bold text-white text-base">Editorial Studio Portrait</h3>
+              <p class="text-xs text-gray-400">Seven Sunday Bldg • Studio Light</p>
+            </div>
+            <label class="cursor-pointer px-3 py-1.5 rounded-lg bg-obsidian hover:bg-gold hover:text-obsidian border border-gold/40 text-gold text-xs font-semibold transition">
+              Test Photo
+              <input type="file" accept="image/*" class="hidden" onchange="previewLocalPhoto(event, 1)" />
+            </label>
+          </div>
+        </div>
+
+        <!-- ==================== SAMPLE PHOTO SLOT 2 ==================== -->
+        <div class="photo-card group relative rounded-2xl bg-obsidian border border-white/10 overflow-hidden flex flex-col">
+          <div class="relative aspect-[4/5] bg-gradient-to-b from-slateDark to-obsidian flex flex-col items-center justify-center p-6 text-center overflow-hidden">
+            <span class="viewfinder-corner top-4 left-4 border-t-2 border-l-2"></span>
+            <span class="viewfinder-corner top-4 right-4 border-t-2 border-r-2"></span>
+            <span class="viewfinder-corner bottom-4 left-4 border-b-2 border-l-2"></span>
+            <span class="viewfinder-corner bottom-4 right-4 border-b-2 border-r-2"></span>
+
+            <!-- UNCOMMENT THIS IMG TAG WHEN YOU ADD YOUR PHOTO IN GITHUB / VS CODE: -->
+            <!-- <img src="images/photo2.jpg" alt="Graduation & Campus Shoot" class="absolute inset-0 w-full h-full object-cover" /> -->
+
+            <img id="preview-img-2" alt="Sample 2 Preview" class="hidden absolute inset-0 w-full h-full object-cover z-10" />
+
+            <div id="placeholder-2" class="relative z-0 flex flex-col items-center">
+              <div class="w-14 h-14 rounded-2xl bg-gold/10 border border-gold/30 flex items-center justify-center text-gold mb-4">
+                <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M15 13a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+              </div>
+              <span class="text-xs font-mono text-gold bg-gold/10 px-3 py-1 rounded-full mb-2">images/photo2.jpg</span>
+              <p class="text-sm font-medium text-gray-300">Sample Slot #02</p>
+              <p class="text-xs text-gray-500 mt-1 max-w-[200px]">Drop your graduation / milestone photo here</p>
+            </div>
+          </div>
+
+          <div class="p-5 border-t border-white/10 flex items-center justify-between bg-charcoal">
+            <div>
+              <h3 class="font-serif font-bold text-white text-base">Graduation & Milestones</h3>
+              <p class="text-xs text-gray-400">Eldoret Campus & Studio</p>
+            </div>
+            <label class="cursor-pointer px-3 py-1.5 rounded-lg bg-obsidian hover:bg-gold hover:text-obsidian border border-gold/40 text-gold text-xs font-semibold transition">
+              Test Photo
+              <input type="file" accept="image/*" class="hidden" onchange="previewLocalPhoto(event, 2)" />
+            </label>
+          </div>
+        </div>
+
+        <!-- ==================== SAMPLE PHOTO SLOT 3 ==================== -->
+        <div class="photo-card group relative rounded-2xl bg-obsidian border border-white/10 overflow-hidden flex flex-col">
+          <div class="relative aspect-[4/5] bg-gradient-to-b from-slateDark to-obsidian flex flex-col items-center justify-center p-6 text-center overflow-hidden">
+            <span class="viewfinder-corner top-4 left-4 border-t-2 border-l-2"></span>
+            <span class="viewfinder-corner top-4 right-4 border-t-2 border-r-2"></span>
+            <span class="viewfinder-corner bottom-4 left-4 border-b-2 border-l-2"></span>
+            <span class="viewfinder-corner bottom-4 right-4 border-b-2 border-r-2"></span>
+
+            <!-- UNCOMMENT THIS IMG TAG WHEN YOU ADD YOUR PHOTO IN GITHUB / VS CODE: -->
+            <!-- <img src="images/photo3.jpg" alt="Bridal & Couples Session" class="absolute inset-0 w-full h-full object-cover" /> -->
+
+            <img id="preview-img-3" alt="Sample 3 Preview" class="hidden absolute inset-0 w-full h-full object-cover z-10" />
+
+            <div id="placeholder-3" class="relative z-0 flex flex-col items-center">
+              <div class="w-14 h-14 rounded-2xl bg-gold/10 border border-gold/30 flex items-center justify-center text-gold mb-4">
+                <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M15 13a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+              </div>
+              <span class="text-xs font-mono text-gold bg-gold/10 px-3 py-1 rounded-full mb-2">images/photo3.jpg</span>
+              <p class="text-sm font-medium text-gray-300">Sample Slot #03</p>
+              <p class="text-xs text-gray-500 mt-1 max-w-[200px]">Drop your wedding / engagement sample here</p>
+            </div>
+          </div>
+
+          <div class="p-5 border-t border-white/10 flex items-center justify-between bg-charcoal">
+            <div>
+              <h3 class="font-serif font-bold text-white text-base">Bridal & Engagement</h3>
+              <p class="text-xs text-gray-400">Rift Valley Golden Hour</p>
+            </div>
+            <label class="cursor-pointer px-3 py-1.5 rounded-lg bg-obsidian hover:bg-gold hover:text-obsidian border border-gold/40 text-gold text-xs font-semibold transition">
+              Test Photo
+              <input type="file" accept="image/*" class="hidden" onchange="previewLocalPhoto(event, 3)" />
+            </label>
+          </div>
+        </div>
+
+        <!-- ==================== SAMPLE PHOTO SLOT 4 ==================== -->
+        <div class="photo-card group relative rounded-2xl bg-obsidian border border-white/10 overflow-hidden flex flex-col">
+          <div class="relative aspect-[4/5] bg-gradient-to-b from-slateDark to-obsidian flex flex-col items-center justify-center p-6 text-center overflow-hidden">
+            <span class="viewfinder-corner top-4 left-4 border-t-2 border-l-2"></span>
+            <span class="viewfinder-corner top-4 right-4 border-t-2 border-r-2"></span>
+            <span class="viewfinder-corner bottom-4 left-4 border-b-2 border-l-2"></span>
+            <span class="viewfinder-corner bottom-4 right-4 border-b-2 border-r-2"></span>
+
+            <!-- UNCOMMENT THIS IMG TAG WHEN YOU ADD YOUR PHOTO IN GITHUB / VS CODE: -->
+            <!-- <img src="images/photo4.jpg" alt="Fashion & Streetwear Eldoret" class="absolute inset-0 w-full h-full object-cover" /> -->
+
+            <img id="preview-img-4" alt="Sample 4 Preview" class="hidden absolute inset-0 w-full h-full object-cover z-10" />
+
+            <div id="placeholder-4" class="relative z-0 flex flex-col items-center">
+              <div class="w-14 h-14 rounded-2xl bg-gold/10 border border-gold/30 flex items-center justify-center text-gold mb-4">
+                <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M15 13a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+              </div>
+              <span class="text-xs font-mono text-gold bg-gold/10 px-3 py-1 rounded-full mb-2">images/photo4.jpg</span>
+              <p class="text-sm font-medium text-gray-300">Sample Slot #04</p>
+              <p class="text-xs text-gray-500 mt-1 max-w-[200px]">Drop your fashion & streetwear shoot here</p>
+            </div>
+          </div>
+
+          <div class="p-5 border-t border-white/10 flex items-center justify-between bg-charcoal">
+            <div>
+              <h3 class="font-serif font-bold text-white text-base">Fashion & Streetwear</h3>
+              <p class="text-xs text-gray-400">Kimalel Street Urban Look</p>
+            </div>
+            <label class="cursor-pointer px-3 py-1.5 rounded-lg bg-obsidian hover:bg-gold hover:text-obsidian border border-gold/40 text-gold text-xs font-semibold transition">
+              Test Photo
+              <input type="file" accept="image/*" class="hidden" onchange="previewLocalPhoto(event, 4)" />
+            </label>
+          </div>
+        </div>
+
+        <!-- ==================== SAMPLE PHOTO SLOT 5 ==================== -->
+        <div class="photo-card group relative rounded-2xl bg-obsidian border border-white/10 overflow-hidden flex flex-col">
+          <div class="relative aspect-[4/5] bg-gradient-to-b from-slateDark to-obsidian flex flex-col items-center justify-center p-6 text-center overflow-hidden">
+            <span class="viewfinder-corner top-4 left-4 border-t-2 border-l-2"></span>
+            <span class="viewfinder-corner top-4 right-4 border-t-2 border-r-2"></span>
+            <span class="viewfinder-corner bottom-4 left-4 border-b-2 border-l-2"></span>
+            <span class="viewfinder-corner bottom-4 right-4 border-b-2 border-r-2"></span>
+
+            <!-- UNCOMMENT THIS IMG TAG WHEN YOU ADD YOUR PHOTO IN GITHUB / VS CODE: -->
+            <!-- <img src="images/photo5.jpg" alt="Corporate & Executive Branding" class="absolute inset-0 w-full h-full object-cover" /> -->
+
+            <img id="preview-img-5" alt="Sample 5 Preview" class="hidden absolute inset-0 w-full h-full object-cover z-10" />
+
+            <div id="placeholder-5" class="relative z-0 flex flex-col items-center">
+              <div class="w-14 h-14 rounded-2xl bg-gold/10 border border-gold/30 flex items-center justify-center text-gold mb-4">
+                <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M15 13a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+              </div>
+              <span class="text-xs font-mono text-gold bg-gold/10 px-3 py-1 rounded-full mb-2">images/photo5.jpg</span>
+              <p class="text-sm font-medium text-gray-300">Sample Slot #05</p>
+              <p class="text-xs text-gray-500 mt-1 max-w-[200px]">Drop your corporate / executive headshot here</p>
+            </div>
+          </div>
+
+          <div class="p-5 border-t border-white/10 flex items-center justify-between bg-charcoal">
+            <div>
+              <h3 class="font-serif font-bold text-white text-base">Corporate & Branding</h3>
+              <p class="text-xs text-gray-400">Executive Studio Backdrop</p>
+            </div>
+            <label class="cursor-pointer px-3 py-1.5 rounded-lg bg-obsidian hover:bg-gold hover:text-obsidian border border-gold/40 text-gold text-xs font-semibold transition">
+              Test Photo
+              <input type="file" accept="image/*" class="hidden" onchange="previewLocalPhoto(event, 5)" />
+            </label>
+          </div>
+        </div>
+
+        <!-- ==================== SAMPLE PHOTO SLOT 6 ==================== -->
+        <div class="photo-card group relative rounded-2xl bg-obsidian border border-white/10 overflow-hidden flex flex-col">
+          <div class="relative aspect-[4/5] bg-gradient-to-b from-slateDark to-obsidian flex flex-col items-center justify-center p-6 text-center overflow-hidden">
+            <span class="viewfinder-corner top-4 left-4 border-t-2 border-l-2"></span>
+            <span class="viewfinder-corner top-4 right-4 border-t-2 border-r-2"></span>
+            <span class="viewfinder-corner bottom-4 left-4 border-b-2 border-l-2"></span>
+            <span class="viewfinder-corner bottom-4 right-4 border-b-2 border-r-2"></span>
+
+            <!-- UNCOMMENT THIS IMG TAG WHEN YOU ADD YOUR PHOTO IN GITHUB / VS CODE: -->
+            <!-- <img src="images/photo6.jpg" alt="Birthday & Glam Shoot" class="absolute inset-0 w-full h-full object-cover" /> -->
+
+            <img id="preview-img-6" alt="Sample 6 Preview" class="hidden absolute inset-0 w-full h-full object-cover z-10" />
+
+            <div id="placeholder-6" class="relative z-0 flex flex-col items-center">
+              <div class="w-14 h-14 rounded-2xl bg-gold/10 border border-gold/30 flex items-center justify-center text-gold mb-4">
+                <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M15 13a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+              </div>
+              <span class="text-xs font-mono text-gold bg-gold/10 px-3 py-1 rounded-full mb-2">images/photo6.jpg</span>
+              <p class="text-sm font-medium text-gray-300">Sample Slot #06</p>
+              <p class="text-xs text-gray-500 mt-1 max-w-[200px]">Drop your birthday / luxury glam shoot here</p>
+            </div>
+          </div>
+
+          <div class="p-5 border-t border-white/10 flex items-center justify-between bg-charcoal">
+            <div>
+              <h3 class="font-serif font-bold text-white text-base">Birthday & Luxury Glam</h3>
+              <p class="text-xs text-gray-400">Banana Imperium Signature Set</p>
+            </div>
+            <label class="cursor-pointer px-3 py-1.5 rounded-lg bg-obsidian hover:bg-gold hover:text-obsidian border border-gold/40 text-gold text-xs font-semibold transition">
+              Test Photo
+              <input type="file" accept="image/*" class="hidden" onchange="previewLocalPhoto(event, 6)" />
+            </label>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- EDIT HERE 3: PHOTOSHOOT PACKAGES & PRICING (KES)                      -->
+  <!-- ===================================================================== -->
+  <section id="packages" class="py-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-14">
+        <span class="text-xs font-bold uppercase tracking-[0.25em] text-gold">Transparent Rates</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white mt-2">Studio & Outdoor Packages</h2>
+        <p class="text-gray-400 text-sm sm:text-base mt-3">
+          Tailored sessions at Seven Sunday Building or on-location around Eldoret City. Select a package to pre-fill your booking.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8">
+        <!-- Package 1 -->
+        <div class="rounded-3xl bg-charcoal border border-white/10 p-8 flex flex-col justify-between hover:border-gold/50 transition">
+          <div>
+            <span class="text-xs font-semibold uppercase tracking-wider text-gray-400">Starter Session</span>
+            <h3 class="font-serif text-2xl font-bold text-white mt-2">Classic Studio</h3>
+            <div class="mt-4 flex items-baseline gap-1">
+              <span class="text-3xl font-bold text-gold">KES 3,500</span>
+              <span class="text-xs text-gray-400">/ session</span>
+            </div>
+            <ul class="mt-6 space-y-3 text-sm text-gray-300">
+              <li class="flex items-center gap-2.5"><span class="text-gold">&#10003;</span> 45 Minutes at Seven Sunday Bldg Studio</li>
+              <li class="flex items-center gap-2.5"><span class="text-gold">&#10003;</span> 10 High-End Retouched Digital Photos</li>
+              <li class="flex items-center gap-2.5"><span class="text-gold">&#10003;</span> Up to 2 Outfit Changes</li>
+              <li class="flex items-center gap-2.5"><span class="text-gold">&#10003;</span> Choice of 2 Studio Backdrops</li>
+            </ul>
+          </div>
+          <button onclick="selectPackage('Classic Studio (KES 3,500)')" class="mt-8 w-full py-3.5 rounded-xl bg-obsidian hover:bg-gold hover:text-obsidian border border-gold/40 text-gold font-semibold text-sm transition">
+            Select Classic Studio
+          </button>
+        </div>
+
+        <!-- Package 2 (Featured) -->
+        <div class="relative rounded-3xl bg-gradient-to-b from-slateDark to-charcoal border-2 border-gold p-8 flex flex-col justify-between gold-border-glow">
+          <span class="absolute -top-3.5 right-6 px-3.5 py-1 rounded-full bg-gold text-obsidian text-xs font-bold uppercase tracking-wider">
+            Most Popular
+          </span>
+          <div>
+            <span class="text-xs font-semibold uppercase tracking-wider text-gold">Signature Imperium</span>
+            <h3 class="font-serif text-2xl font-bold text-white mt-2">Eldoret City Combo</h3>
+            <div class="mt-4 flex items-baseline gap-1">
+              <span class="text-3xl font-bold text-gold">KES 7,500</span>
+              <span class="text-xs text-gray-400">/ session</span>
+            </div>
+            <ul class="mt-6 space-y-3 text-sm text-gray-200">
+              <li class="flex items-center gap-2.5"><span class="text-gold">&#10003;</span> 2 Hours (Studio + Eldoret Outdoor)</li>
+              <li class="flex items-center gap-2.5"><span class="text-gold">&#10003;</span> 25 Magazine-Grade Edited Photos</li>
+              <li class="flex items-center gap-2.5"><span class="text-gold">&#10003;</span> Up to 4 Outfit Changes</li>
+              <li class="flex items-center gap-2.5"><span class="text-gold">&#10003;</span> 1 Short Reels / TikTok Behind-the-Scenes Clip</li>
+            </ul>
+          </div>
+          <button onclick="selectPackage('Eldoret City Combo (KES 7,500)')" class="mt-8 w-full py-3.5 rounded-xl bg-gradient-to-r from-gold to-gold-amber text-obsidian font-bold text-sm hover:brightness-110 transition shadow-lg">
+            Select City Combo
+          </button>
+        </div>
+
+        <!-- Package 3 -->
+        <div class="rounded-3xl bg-charcoal border border-white/10 p-8 flex flex-col justify-between hover:border-gold/50 transition">
+          <div>
+            <span class="text-xs font-semibold uppercase tracking-wider text-gray-400">Luxury & Events</span>
+            <h3 class="font-serif text-2xl font-bold text-white mt-2">VIP Imperium</h3>
+            <div class="mt-4 flex items-baseline gap-1">
+              <span class="text-3xl font-bold text-gold">KES 15,000</span>
+              <span class="text-xs text-gray-400">/ package</span>
+            </div>
+            <ul class="mt-6 space-y-3 text-sm text-gray-300">
+              <li class="flex items-center gap-2.5"><span class="text-gold">&#10003;</span> Half-Day Creative Direction & Shoot</li>
+              <li class="flex items-center gap-2.5"><span class="text-gold">&#10003;</span> 50+ Retouched Photos + Full Raw Gallery</li>
+              <li class="flex items-center gap-2.5"><span class="text-gold">&#10003;</span> Unlimited Outfits + A3 Framed Portrait</li>
+              <li class="flex items-center gap-2.5"><span class="text-gold">&#10003;</span> Priority 24-Hour Express Delivery</li>
+            </ul>
+          </div>
+          <button onclick="selectPackage('VIP Imperium (KES 15,000)')" class="mt-8 w-full py-3.5 rounded-xl bg-obsidian hover:bg-gold hover:text-obsidian border border-gold/40 text-gold font-semibold text-sm transition">
+            Select VIP Imperium
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- EDIT HERE 4: LOCATION & BOOKING SECTION (SEVEN SUNDAY BLDG, ELDORET)  -->
+  <!-- ===================================================================== -->
+  <section id="location" class="py-20 bg-charcoal/60 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-10 items-start">
+
+        <!-- Left: Seven Sunday Building, Kimalel Street Location Guide -->
+        <div class="lg:col-span-5 space-y-6">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-[0.25em] text-gold">Visit Our Studio</span>
+            <h2 class="font-serif text-3xl font-bold text-white mt-2">Seven Sunday Building, Eldoret</h2>
+            <p class="text-gray-400 text-sm mt-3 leading-relaxed">
+              Conveniently situated right in the heart of Eldoret CBD along <strong class="text-white">Kimalel Street</strong>, inside the iconic <strong class="text-gold">Seven Sunday Building</strong>. Easy access for solo portraits, groups, and commercial productions.
+            </p>
+          </div>
+
+          <!-- Styled Eldoret CBD Street Schematic Card -->
+          <div class="rounded-2xl bg-obsidian border border-gold/30 p-5">
+            <div class="flex items-center justify-between text-xs text-gray-400 mb-3">
+              <span class="font-semibold text-white">Eldoret CBD Studio Pin</span>
+              <span class="text-gold">Kimalel Street</span>
+            </div>
+            <div class="rounded-xl bg-charcoal p-4 border border-white/5 relative overflow-hidden">
+              <svg viewBox="0 0 360 170" class="w-full h-auto" xmlns="http://www.w3.org/2000/svg">
+                <rect width="360" height="170" fill="#14171D"/>
+                <!-- Main Eldoret Roads -->
+                <line x1="0" y1="50" x2="360" y2="50" stroke="#2D3342" stroke-width="14"/>
+                <text x="18" y="53" fill="#9CA3AF" font-size="8" font-family="Inter, sans-serif">UGANDA ROAD (ELDORET CBD)</text>
+                
+                <line x1="180" y1="0" x2="180" y2="170" stroke="#D4AF37" stroke-opacity="0.35" stroke-width="16"/>
+                <text x="184" y="158" fill="#F3D266" font-size="8" font-weight="bold" font-family="Inter, sans-serif">KIMALEL STREET</text>
+
+                <!-- Seven Sunday Building Marker -->
+                <rect x="132" y="76" width="96" height="52" rx="8" fill="#0B0D10" stroke="#D4AF37" stroke-width="2"/>
+                <circle cx="180" cy="92" r="5" fill="#F59E0B"/>
+                <text x="180" y="108" text-anchor="middle" fill="#FFFFFF" font-size="8.5" font-weight="bold" font-family="Inter, sans-serif">SEVEN SUNDAY BLDG</text>
+                <text x="180" y="119" text-anchor="middle" fill="#D4AF37" font-size="7" font-family="Inter, sans-serif">Banana Imperium Studio</text>
+              </svg>
+            </div>
+            <div class="mt-4 space-y-2 text-xs text-gray-300">
+              <p><strong class="text-gold">Address:</strong> Seven Sunday Building, Kimalel Street, Eldoret City, Kenya</p>
+              <p><strong class="text-gold">Studio Hours:</strong> Mon – Sat: 8:00 AM – 7:00 PM | Sun: By Appointment</p>
+              <p><strong class="text-gold">Studio Line:</strong> +254 700 000 000 *(Edit in code)*</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Interactive Booking Form -->
+        <div id="booking" class="lg:col-span-7 rounded-3xl bg-obsidian border border-white/10 p-6 sm:p-10 shadow-2xl">
+          <h3 class="font-serif text-2xl sm:text-3xl font-bold text-white">Book Your Photoshoot</h3>
+          <p class="text-gray-400 text-sm mt-1 mb-6">Fill in your session details below to generate an instant booking pass or ask JJDOJEROME for help.</p>
+
+          <form id="bookingForm" onsubmit="handleBookingSubmit(event)" class="space-y-5">
+            <div class="grid sm:grid-cols-2 gap-5">
+              <div>
+                <label class="block text-xs font-semibold uppercase tracking-wider text-gray-300 mb-2">Your Full Name</label>
+                <input type="text" id="clientName" required placeholder="e.g., Faith Chebet" class="w-full px-4 py-3 rounded-xl bg-charcoal border border-white/15 text-white text-sm focus:outline-none focus:border-gold" />
+              </div>
+              <div>
+                <label class="block text-xs font-semibold uppercase tracking-wider text-gray-300 mb-2">Phone / WhatsApp</label>
+                <input type="tel" id="clientPhone" required placeholder="e.g., 0712 345 678" class="w-full px-4 py-3 rounded-xl bg-charcoal border border-white/15 text-white text-sm focus:outline-none focus:border-gold" />
+              </div>
+            </div>
+
+            <div class="grid sm:grid-cols-2 gap-5">
+              <div>
+                <label class="block text-xs font-semibold uppercase tracking-wider text-gray-300 mb-2">Select Package</label>
+                <select id="packageSelect" class="w-full px-4 py-3 rounded-xl bg-charcoal border border-white/15 text-white text-sm focus:outline-none focus:border-gold">
+                  <option value="Classic Studio (KES 3,500)">Classic Studio (KES 3,500)</option>
+                  <option value="Eldoret City Combo (KES 7,500)" selected>Eldoret City Combo (KES 7,500)</option>
+                  <option value="VIP Imperium (KES 15,000)">VIP Imperium (KES 15,000)</option>
+                  <option value="Custom Event / Graduation Shoot">Custom Event / Graduation Shoot</option>
+                </select>
+              </div>
+              <div>
+                <label class="block text-xs font-semibold uppercase tracking-wider text-gray-300 mb-2">Preferred Location</label>
+                <select id="shootLocation" class="w-full px-4 py-3 rounded-xl bg-charcoal border border-white/15 text-white text-sm focus:outline-none focus:border-gold">
+                  <option value="Seven Sunday Building Studio (Kimalel St)">Seven Sunday Building Studio (Kimalel St)</option>
+                  <option value="Seven Sunday Studio + Eldoret CBD Outdoor">Seven Sunday Studio + Eldoret CBD Outdoor</option>
+                  <option value="On-Location Around Eldoret / Campus">On-Location Around Eldoret / Campus</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="grid sm:grid-cols-2 gap-5">
+              <div>
+                <label class="block text-xs font-semibold uppercase tracking-wider text-gray-300 mb-2">Preferred Date</label>
+                <input type="date" id="shootDate" required class="w-full px-4 py-3 rounded-xl bg-charcoal border border-white/15 text-white text-sm focus:outline-none focus:border-gold" />
+              </div>
+              <div>
+                <label class="block text-xs font-semibold uppercase tracking-wider text-gray-300 mb-2">Preferred Time</label>
+                <select id="shootTime" class="w-full px-4 py-3 rounded-xl bg-charcoal border border-white/15 text-white text-sm focus:outline-none focus:border-gold">
+                  <option value="9:00 AM (Morning Studio Light)">9:00 AM (Morning Studio Light)</option>
+                  <option value="12:00 PM (Midday Session)">12:00 PM (Midday Session)</option>
+                  <option value="3:30 PM (Golden Hour Session)">3:30 PM (Golden Hour Session)</option>
+                  <option value="5:30 PM (Evening Studio Session)">5:30 PM (Evening Studio Session)</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label class="block text-xs font-semibold uppercase tracking-wider text-gray-300 mb-2">Creative Notes / Outfits</label>
+              <textarea id="shootNotes" rows="3" placeholder="Tell us your theme, number of people, or outfit ideas..." class="w-full px-4 py-3 rounded-xl bg-charcoal border border-white/15 text-white text-sm focus:outline-none focus:border-gold"></textarea>
+            </div>
+
+            <button type="submit" class="w-full py-4 rounded-xl bg-gradient-to-r from-gold to-gold-amber text-obsidian font-bold text-sm tracking-wide hover:brightness-110 transition shadow-lg">
+              Confirm Booking Pass
+            </button>
+          </form>
+
+          <!-- Booking Confirmation Box (Hidden until submitted) -->
+          <div id="bookingConfirmation" class="hidden mt-6 p-5 rounded-2xl bg-emerald-950/50 border border-emerald-500/40 text-sm">
+            <div class="flex items-center justify-between mb-2">
+              <span class="font-bold text-emerald-300 flex items-center gap-2">
+                &#10003; Banana Imperium Booking Pass Ready!
+              </span>
+              <button onclick="copyBookingReceipt()" class="text-xs px-3 py-1 rounded-lg bg-emerald-500/20 hover:bg-emerald-500/30 text-emerald-200 font-medium">
+                Copy Pass
+              </button>
+            </div>
+            <pre id="receiptText" class="whitespace-pre-wrap font-sans text-xs text-gray-200 leading-relaxed bg-obsidian/70 p-3.5 rounded-xl border border-white/10 mt-2"></pre>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- FOOTER                                                                -->
+  <!-- ===================================================================== -->
+  <footer class="py-10 bg-obsidian border-t border-white/10 text-center text-xs text-gray-400">
+    <div class="max-w-7xl mx-auto px-4">
+      <p class="font-serif text-base font-bold text-white mb-1">BANANA IMPERIUM STUDIO</p>
+      <p>Seven Sunday Building, Kimalel Street • Eldoret City, Kenya</p>
+      <p class="mt-3 text-gray-500">&copy; 2026 Banana Imperium Studio. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- ===================================================================== -->
+  <!-- FLOATING AI ASSISTANT WIDGET: "CHAT WITH JJDOJEROME"                  -->
+  <!-- ===================================================================== -->
+  <div class="fixed bottom-5 right-5 z-50 flex flex-col items-end">
+    <!-- Chat Window Drawer -->
+    <div id="jjdojeromeWindow" class="hidden w-[92vw] sm:w-96 rounded-3xl bg-charcoal border border-gold/40 shadow-2xl overflow-hidden mb-3 flex flex-col">
+      <!-- Chat Header -->
+      <div class="px-5 py-4 bg-gradient-to-r from-obsidian via-slateDark to-obsidian border-b border-gold/30 flex items-center justify-between">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-full bg-gradient-to-br from-gold-light to-gold-amber text-obsidian font-bold flex items-center justify-center text-sm shadow">
+            JJ
+          </div>
+          <div>
+            <h4 class="font-bold text-white text-sm leading-tight">Chat with JJDOJEROME</h4>
+            <p class="text-[11px] text-gold flex items-center gap-1.5">
+              <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
+              Banana Imperium AI Concierge
+            </p>
+          </div>
+        </div>
+        <button onclick="toggleChat(false)" class="p-1.5 rounded-lg text-gray-400 hover:text-white hover:bg-white/10 transition" aria-label="Close chat">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+
+      <!-- Chat Messages Feed -->
+      <div id="chatMessages" class="p-4 h-72 overflow-y-auto space-y-3 chat-scroll bg-obsidian/90 text-sm">
+        <!-- Initial Greeting from JJDOJEROME -->
+        <div class="flex items-start gap-2.5">
+          <div class="w-7 h-7 rounded-full bg-gold/20 border border-gold/40 text-gold flex items-center justify-center text-xs font-bold shrink-0">JJ</div>
+          <div class="bg-charcoal border border-white/10 rounded-2xl rounded-tl-none px-3.5 py-2.5 text-gray-200 text-xs leading-relaxed">
+            Jambo! Welcome to <strong class="text-gold">Banana Imperium Studio</strong> at <strong class="text-white">Seven Sunday Building, Kimalel Street, Eldoret</strong>. I am <strong class="text-gold">JJDOJEROME</strong>—ask me anything about photoshoot packages, pricing, locations, or booking!
+          </div>
+        </div>
+      </div>
+
+      <!-- Quick Prompt Chips -->
+      <div class="px-3 py-2 bg-charcoal border-t border-white/5 flex gap-1.5 overflow-x-auto">
+        <button onclick="sendQuickQuestion('What are your photoshoot prices?')" class="shrink-0 text-[11px] px-2.5 py-1 rounded-full bg-obsidian hover:bg-gold hover:text-obsidian border border-gold/30 text-gold transition">
+          Prices (KES)
+        </button>
+        <button onclick="sendQuickQuestion('Where is Seven Sunday Building located?')" class="shrink-0 text-[11px] px-2.5 py-1 rounded-full bg-obsidian hover:bg-gold hover:text-obsidian border border-gold/30 text-gold transition">
+          Eldoret Location
+        </button>
+        <button onclick="sendQuickQuestion('How long until I get my edited photos?')" class="shrink-0 text-[11px] px-2.5 py-1 rounded-full bg-obsidian hover:bg-gold hover:text-obsidian border border-gold/30 text-gold transition">
+          Turnaround Time
+        </button>
+        <button onclick="sendQuickQuestion('Do you allow outfit changes?')" class="shrink-0 text-[11px] px-2.5 py-1 rounded-full bg-obsidian hover:bg-gold hover:text-obsidian border border-gold/30 text-gold transition">
+          Outfit Changes
+        </button>
+      </div>
+
+      <!-- Chat Input Form -->
+      <form onsubmit="handleChatSubmit(event)" class="p-3 bg-charcoal border-t border-white/10 flex items-center gap-2">
+        <input type="text" id="chatInput" placeholder="Ask JJDOJEROME a question..." class="flex-1 px-3.5 py-2.5 rounded-xl bg-obsidian border border-white/15 text-white text-xs focus:outline-none focus:border-gold" />
+        <button type="submit" class="px-4 py-2.5 rounded-xl bg-gradient-to-r from-gold to-gold-amber text-obsidian font-bold text-xs hover:brightness-110 transition">
+          Send
+        </button>
+      </form>
+    </div>
+
+    <!-- Floating Trigger Button -->
+    <button onclick="toggleChat()" class="group flex items-center gap-3 px-5 py-3.5 rounded-full bg-gradient-to-r from-gold to-gold-amber text-obsidian font-bold text-sm shadow-2xl hover:scale-105 transition">
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/></svg>
+      <span>Chat with JJDOJEROME</span>
+    </button>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- JAVASCRIPT LOGIC (PHOTO PREVIEW, BOOKING, & JJDOJEROME AI ASSISTANT)  -->
+  <!-- ===================================================================== -->
+  <script>
+    // 1. Live Local Photo Preview (Lets you test photos in browser before pushing to GitHub)
+    function previewLocalPhoto(event, slotNumber) {
+      const file = event.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function(e) {
+        const img = document.getElementById(`preview-img-${slotNumber}`);
+        const placeholder = document.getElementById(`placeholder-${slotNumber}`);
+        img.src = e.target.result;
+        img.classList.remove('hidden');
+        if (placeholder) placeholder.classList.add('hidden');
+      };
+      reader.readAsDataURL(file);
+    }
+
+    // 2. Select Package & Scroll Smoothly to Booking Form
+    function selectPackage(packageName) {
+      const select = document.getElementById('packageSelect');
+      select.value = packageName;
+      document.getElementById('booking').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    // 3. Handle Photoshoot Booking Submission
+    function handleBookingSubmit(event) {
+      event.preventDefault();
+      const name = document.getElementById('clientName').value.trim();
+      const phone = document.getElementById('clientPhone').value.trim();
+      const pkg = document.getElementById('packageSelect').value;
+      const loc = document.getElementById('shootLocation').value;
+      const date = document.getElementById('shootDate').value;
+      const time = document.getElementById('shootTime').value;
+      const notes = document.getElementById('shootNotes').value.trim() || 'None';
+
+      const receipt = [
+        `STUDIO: Banana Imperium Studio (Eldoret City)`,
+        `ADDRESS: Seven Sunday Building, Kimalel Street`,
+        `CLIENT: ${name} (${phone})`,
+        `PACKAGE: ${pkg}`,
+        `LOCATION: ${loc}`,
+        `DATE & TIME: ${date} at ${time}`,
+        `NOTES: ${notes}`
+      ].join('\n');
+
+      document.getElementById('receiptText').textContent = receipt;
+      document.getElementById('bookingConfirmation').classList.remove('hidden');
+    }
+
+    function copyBookingReceipt() {
+      const text = document.getElementById('receiptText').textContent;
+      const tempArea = document.createElement('textarea');
+      tempArea.value = text;
+      document.body.appendChild(tempArea);
+      tempArea.select();
+      document.execCommand('copy');
+      document.body.removeChild(tempArea);
+    }
+
+    // =====================================================================
+    // EDIT HERE 5: JJDOJEROME AI ASSISTANT KNOWLEDGE BASE & RESPONSES
+    // =====================================================================
+    function toggleChat(forceState) {
+      const win = document.getElementById('jjdojeromeWindow');
+      if (typeof forceState === 'boolean') {
+        win.classList.toggle('hidden', !forceState);
+      } else {
+        win.classList.toggle('hidden');
+      }
+    }
+
+    function appendMessage(sender, text) {
+      const feed = document.getElementById('chatMessages');
+      const wrapper = document.createElement('div');
+
+      if (sender === 'user') {
+        wrapper.className = 'flex justify-end';
+        wrapper.innerHTML = `
+          <div class="bg-gold text-obsidian font-medium rounded-2xl rounded-tr-none px-3.5 py-2.5 text-xs max-w-[80%] leading-relaxed">
+            ${escapeHtml(text)}
+          </div>
+        `;
+      } else {
+        wrapper.className = 'flex items-start gap-2.5';
+        wrapper.innerHTML = `
+          <div class="w-7 h-7 rounded-full bg-gold/20 border border-gold/40 text-gold flex items-center justify-center text-xs font-bold shrink-0">JJ</div>
+          <div class="bg-charcoal border border-white/10 rounded-2xl rounded-tl-none px-3.5 py-2.5 text-gray-200 text-xs max-w-[82%] leading-relaxed">
+            ${text}
+          </div>
+        `;
+      }
+
+      feed.appendChild(wrapper);
+      feed.scrollTop = feed.scrollHeight;
+    }
+
+    function escapeHtml(str) {
+      return str.replace(/[&<>"']/g, function(m) {
+        return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[m];
+      });
+    }
+
+    function getJJDojeromeReply(question) {
+      const q = question.toLowerCase();
+
+      if (q.includes('price') || q.includes('cost') || q.includes('package') || q.includes('how much') || q.includes('kes')) {
+        return `Our packages at <strong class="text-gold">Banana Imperium Studio</strong> are:<br>• <strong>Classic Studio:</strong> KES 3,500 (10 edited photos)<br>• <strong>Eldoret City Combo:</strong> KES 7,500 (25 edited photos + outdoor)<br>• <strong>VIP Imperium:</strong> KES 15,000 (50+ photos + A3 frame).`;
+      }
+      if (q.includes('where') || q.includes('location') || q.includes('eldoret') || q.includes('seven sunday') || q.includes('kimalel')) {
+        return `We are located in <strong class="text-white">Eldoret City</strong> at <strong class="text-gold">Seven Sunday Building, Kimalel Street</strong> (right in Eldoret CBD near Uganda Road).`;
+      }
+      if (q.includes('time') || q.includes('long') || q.includes('deliver') || q.includes('ready') || q.includes('edit')) {
+        return `Standard turnaround is <strong class="text-gold">48 hours</strong> for fully retouched high-resolution photos. VIP Imperium clients receive priority <strong class="text-white">24-hour express delivery</strong>!`;
+      }
+      if (q.includes('outfit') || q.includes('clothes') || q.includes('change')) {
+        return `Yes! Classic Studio includes <strong class="text-gold">2 outfit changes</strong>, Eldoret City Combo allows <strong class="text-gold">4 outfit changes</strong>, and VIP Imperium includes <strong class="text-gold">unlimited outfits</strong> in our private changing room.`;
+      }
+      if (q.includes('book') || q.includes('reserve') || q.includes('appointment') || q.includes('date')) {
+        return `You can reserve your date right on this page using the <strong class="text-gold">Book Your Photoshoot</strong> form above! We are open Monday–Saturday (8 AM – 7 PM) and Sundays by appointment.`;
+      }
+      if (q.includes('hello') || q.includes('hi') || q.includes('jambo') || q.includes('hey')) {
+        return `Jambo! I'm <strong class="text-gold">JJDOJEROME</strong>. How can I help you plan your photoshoot at Seven Sunday Building today?`;
+      }
+
+      return `Great question! At <strong class="text-gold">Banana Imperium Studio</strong> (Seven Sunday Building, Kimalel St, Eldoret), we handle studio portraits, graduations, weddings, and outdoor shoots. You can fill out the booking form above or ask me about <strong>prices</strong>, <strong>directions</strong>, or <strong>outfit changes</strong>!`;
+    }
+
+    function sendQuickQuestion(text) {
+      appendMessage('user', text);
+      setTimeout(() => {
+        appendMessage('bot', getJJDojeromeReply(text));
+      }, 300);
+    }
+
+    function handleChatSubmit(event) {
+      event.preventDefault();
+      const input = document.getElementById('chatInput');
+      const text = input.value.trim();
+      if (!text) return;
+
+      appendMessage('user', text);
+      input.value = '';
+
+      setTimeout(() => {
+        appendMessage('bot', getJJDojeromeReply(text));
+      }, 350);
+    }
+  </script>
+</body>
+</html>
